@@ -2,6 +2,7 @@ import Link from "next/link"
 
 export default function HomePage() {
   return (
+    <div>Heading</div>
     <div className="min-h-dvh bg-black text-white">
       <div className="mx-auto max-w-5xl px-4 py-12">
         <div className="text-center space-y-3">

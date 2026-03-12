@@ -33,6 +33,7 @@ export default function HomePage() {
           </Link>
         </div>
       </div>
+      <div>footer</div>
     </div>
   )
 }
